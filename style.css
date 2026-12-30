@@ -72,3 +72,4 @@ footer a{color:#fff}
  .btn.play{font-size:20px;width:100%;text-align:center}
  .cta .btn{width:100%;text-align:center}
 }
+.video-wrap video{position:absolute;inset:0;width:100%;height:100%}
